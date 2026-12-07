@@ -28,16 +28,6 @@ I'm an IT technician from Brazil who builds software that interacts with the phy
 
 I like taking a project from the circuit board to the dashboard, combining embedded hardware, computer vision and web interfaces.
 
-<!--
-### Currently
-
-Descomente e preencha esta seção quando quiser:
-
-- 🔧 Working on: [o que você está construindo agora]
-- 📚 Learning: [o que você está estudando]
-- 🎯 Open to: [ex.: internships, junior roles, collaborations]
--->
-
 ### Tech stack
 
 **Languages & Web**
@@ -59,23 +49,6 @@ Descomente e preencha esta seção quando quiser:
 
 Automated labeling machine with a supervisory web system for real-time monitoring. A Raspberry Pi camera detects the objects on the conveyor with computer vision, controls the label application and reports to the dashboard whether each label was applied correctly.
 
-<!-- **Result:** [ex.: X objects processed in tests, Y% of labels applied correctly] -->
-
-<p align="center">
-  <img src="assets/smartpatch-machine.png" width="700" />
-  <br/><sub>SmartPatch prototype</sub>
-</p>
-
-<table>
-  <tr>
-    <td align="center"><img src="assets/smartpatch-3d.png" width="250" /><br/><sub>3D model</sub></td>
-    <td align="center"><img src="assets/smartpatch-dashboard.png" width="250" /><br/><sub>Supervisory system</sub></td>
-    <td align="center"><img src="assets/smartpatch-circuit.png" width="250" /><br/><sub>Electrical schematic</sub></td>
-  </tr>
-</table>
-
-<!-- [Source code](link-do-repositorio) -->
-
 `Python` `Next.js` `Firebase` `Raspberry Pi` `OpenCV` `Stepper motors`
 
 <br/>
@@ -83,7 +56,5 @@ Automated labeling machine with a supervisory web system for real-time monitorin
 #### 👁️ Computer Vision
 
 Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi.
-
-<!-- **Result:** [what it detects and the problem it solves] -->
 
 `Python` `OpenCV` `Picamera2` `Raspberry Pi`
