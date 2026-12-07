@@ -1,21 +1,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=211820&height=150&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=42&fontColor=E8B8CC&fontAlignY=50" />
+<h1>Gabrielly Maia Alencar</h1>
 
-<br/>
-
-**Information Technology Technician**
-
-Software Development · Computer Vision · Automation
-
-<br/>
+<p>
+  <strong>Information Technology Technician</strong>
+  <br/>
+  Software Development · Computer Vision · Automation
+</p>
 
 <a href="mailto:maiagabrielly2008@gmail.com">
-<img src="https://img.shields.io/badge/Email-BF829D?style=flat-square&logo=gmail&logoColor=211820" />
+  <img src="https://img.shields.io/badge/Email-B97894?style=flat&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
-<img src="https://img.shields.io/badge/LinkedIn-BF829D?style=flat-square&logo=linkedin&logoColor=211820" />
+  <img src="https://img.shields.io/badge/LinkedIn-B97894?style=flat&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
@@ -24,22 +22,20 @@ Software Development · Computer Vision · Automation
 
 ### About
 
-I'm an Information Technology technician from Brazil interested in software development, computer vision and automation.
+I'm an Information Technology technician from Brazil, interested in software development, computer vision and automation.
 
-I enjoy building practical projects and exploring how software and hardware can work together.
+I enjoy building practical projects, exploring new technologies and connecting software with the physical world.
 
 ### Technologies
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
-
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
 </div>
 
-### Projects
+### Selected projects
 
 **SmartPatch**  
-Automated labeling machine with an integrated system for real-time monitoring and control.
+Automated labeling machine with an integrated supervisory system for real-time monitoring and control.
 
 `Python` `Next.js` `Firebase` `ESP32` `Raspberry Pi` `OpenCV`
 
@@ -51,20 +47,16 @@ Image processing and visual inspection using computer vision techniques.
 ### Currently exploring
 
 - Software engineering
-- Computer vision
+- Computer vision and image processing
 - Artificial intelligence
-- Embedded systems
+- Automation and embedded systems
 
 ---
 
 <div align="center">
 
-<a href="https://github.com/gabrielly-js">GitHub</a> ·
+<a href="mailto:maiagabrielly2008@gmail.com">Email</a> ·
 <a href="https://www.linkedin.com/in/gabriellymaiaalencar/">LinkedIn</a> ·
-<a href="mailto:maiagabrielly2008@gmail.com">Email</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=211820&height=3&section=footer" />
+<a href="https://github.com/gabrielly-js">GitHub</a>
 
 </div>
