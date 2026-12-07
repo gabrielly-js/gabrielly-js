@@ -1,111 +1,104 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A43,100:00D9FF&height=190&section=header&text=GABRIELLY%20MAIA&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=60&descSize=13&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100B18,100:241638&height=150&section=header&text=Gabrielly%20Maia&fontSize=48&fontColor=E8DFFF&fontAlignY=48&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Information+Technology+Technician;Exploring+Software+Engineering;Building+ideas+into+reality." />
+<br/>
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3500&pause=1200&color=BDA4E8&center=true&vCenter=true&width=550&lines=Information+Technology+%26+Software;Exploring+ideas+through+technology;Building+things+that+make+a+difference." />
 
-</div>
+<br/><br/>
 
----
-
-## `01` // ABOUT ME
-
-Hello! I'm **Gabrielly Maia**, an Information Technology technician from Manaus, Brazil.
-
-I'm passionate about technology, software development and innovation. I enjoy exploring how programming, automation and computer vision can be combined to create solutions to real-world problems.
-
-My experience includes developing practical projects involving software, hardware integration and intelligent monitoring systems.
-
-- Software Development
-- Computer Vision
-- Automation & Embedded Systems
-- Artificial Intelligence
-- Technology & Innovation
-
-<br clear="right"/>
-
----
-
-## `02` // TECH STACK
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" />
-
-**FRAMEWORKS & DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,firebase" />
-
-**HARDWARE & COMPUTER VISION**
-
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino,opencv" />
-
-**TOOLS & ENVIRONMENT**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+[![GitHub](https://img.shields.io/badge/GitHub-gabrielly--js-211A2E?style=flat-square&logo=github&logoColor=D8C5FF)](https://github.com/gabrielly-js)
+![Location](https://img.shields.io/badge/Manaus-Brazil-211A2E?style=flat-square&logo=googlemaps&logoColor=D8C5FF)
 
 </div>
 
----
+<br/>
 
-## `03` // FEATURED PROJECTS
+## About me
+
+I'm Gabrielly, an Information Technology technician from Brazil with an interest in software development, engineering and technology.
+
+I enjoy turning ideas into practical solutions, exploring different technologies and learning through hands-on projects.
+
+My main interests include software development, computer vision, automation and the integration of hardware and software.
+
+I believe that good technology starts with curiosity and grows through experimentation.
+
+<br/>
+
+## Technologies
 
 <div align="center">
 
-### ◈ SMARTPATCH
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github,vscode&perline=5" />
 
-**Automated Labeling & Intelligent Monitoring System**
+</div>
 
-<img src="https://img.shields.io/badge/AUTOMATION-00E5FF?style=flat-square" />
-<img src="https://img.shields.io/badge/COMPUTER_VISION-7B61FF?style=flat-square" />
-<img src="https://img.shields.io/badge/IoT-00E5FF?style=flat-square" />
+<br/>
+
+## Selected projects
+
+### SmartPatch
+
+**Automated Labeling & Monitoring System**
 
 An automated labeling machine with an integrated supervisory system for real-time monitoring and control.
 
-**Technologies:** Python · Next.js · Firebase · ESP32 · Raspberry Pi · OpenCV
+Combining software development, hardware integration and computer vision to improve industrial processes.
 
-### ◈ COMPUTER VISION
-
-**Visual Inspection & Image Processing**
-
-<img src="https://img.shields.io/badge/IMAGE_PROCESSING-00E5FF?style=flat-square" />
-<img src="https://img.shields.io/badge/PYTHON-7B61FF?style=flat-square" />
-
-Exploring image processing and computer vision techniques for automated label inspection, object detection and visual analysis.
-
-**Technologies:** Python · OpenCV · Raspberry Pi · Picamera2
-
-</div>
+`Python` `Next.js` `Firebase` `ESP32` `Raspberry Pi` `OpenCV`
 
 ---
 
-## `04` // CURRENT OBJECTIVES
+### Computer Vision & Image Processing
 
-```bash
-┌──(gabriellyworkspace)-[~/future]
-└─$ ./initialize_goals.sh
+**Visual Inspection and Automated Analysis**
 
-[✓] Technical training in Information Technology
-[✓] Developing practical engineering projects
-[~] Improving software development skills
-[~] Exploring Artificial Intelligence
-[~] Deepening knowledge in Computer Vision
-[~] Mastering Software Engineering
-[ ] Contributing to open-source projects
-[ ] Building innovative solutions
+Exploring computer vision techniques for image processing, label inspection, object detection and visual analysis.
 
-```
+`Python` `OpenCV` `Picamera2` `Raspberry Pi`
 
----
+<br/>
 
----
+## Currently exploring
+
+- Improving software engineering skills
+- Developing more advanced applications
+- Exploring artificial intelligence and computer vision
+- Learning about automation and embedded systems
+- Building projects that connect software and the real world
+
+<br/>
+
+## GitHub activity
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:050816&height=120&section=footer" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gabrielly-js&show_icons=true&hide_border=true&bg_color=100B18&title_color=C9B2F0&icon_color=A98BDD&text_color=E8E0F0&ring_color=A98BDD" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielly-js&layout=compact&hide_border=true&bg_color=100B18&title_color=C9B2F0&text_color=E8E0F0&langs_count=6" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielly-js&bg_color=100B18&color=C9B2F0&line=A98BDD&point=E8DFFF&area=true&hide_border=true" />
+
+</div>
+
+<br/>
+
+## Let's connect
+
+<div align="center">
+
+<a href="https://github.com/gabrielly-js">
+<img src="https://img.shields.io/badge/GitHub-211A2E?style=for-the-badge&logo=github&logoColor=E8DFFF"/>
+</a>
+
+<br/><br/>
+
+*Always curious. Always creating.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241638,100:100B18&height=90&section=footer"/>
 
 </div>
