@@ -8,11 +8,7 @@
 
 **Information Technology Technician · Aspiring Software Developer**
 
-Brazil 🇧🇷
-
 <br/>
-
-*Curious mind, creative spirit, and a passion for building things through technology.*
 
 </div>
 
