@@ -1,43 +1,34 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:211820,45:49303F,100:80566D&height=190&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=46&fontColor=F9EAF0&fontAlignY=43&desc=SOFTWARE%20%20%C2%B7%20%20TECHNOLOGY%20%20%C2%B7%20%20INNOVATION&descSize=13&descAlignY=70&descColor=E6B8CA" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=211820&height=150&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=42&fontColor=E8B8CC&fontAlignY=50" />
 
 <br/>
 
-### Hello, I'm Gabrielly! ♡
+**Information Technology Technician**
 
-**Information Technology Technician · Aspiring Software Developer**
-
-<br/>
-
-*Curious about technology, passionate about learning and building meaningful things.*
+Software Development · Computer Vision · Automation
 
 <br/>
 
 <a href="mailto:maiagabrielly2008@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-49303F?style=flat-square&logo=gmail&logoColor=F3DCE6" />
+<img src="https://img.shields.io/badge/Email-BF829D?style=flat-square&logo=gmail&logoColor=211820" />
 </a>
 <a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
-<img src="https://img.shields.io/badge/LINKEDIN-49303F?style=flat-square&logo=linkedin&logoColor=F3DCE6" />
-</a>
-<a href="https://github.com/gabrielly-js">
-<img src="https://img.shields.io/badge/GITHUB-49303F?style=flat-square&logo=github&logoColor=F3DCE6" />
+<img src="https://img.shields.io/badge/LinkedIn-BF829D?style=flat-square&logo=linkedin&logoColor=211820" />
 </a>
 
 </div>
 
 ---
 
-## About me
+### About
 
-I'm an Information Technology technician interested in software development, computer vision, automation and engineering.
+I'm an Information Technology technician from Brazil interested in software development, computer vision and automation.
 
-I enjoy exploring new technologies, solving problems and turning ideas into practical projects.
+I enjoy building practical projects and exploring how software and hardware can work together.
 
-I'm especially interested in how software and hardware can work together to create meaningful solutions.
-
-## Tech & tools
+### Technologies
 
 <div align="center">
 
@@ -45,54 +36,35 @@ I'm especially interested in how software and hardware can work together to crea
 
 </div>
 
-## Featured projects
+### Projects
 
-### SmartPatch
+**SmartPatch**  
+Automated labeling machine with an integrated system for real-time monitoring and control.
 
-**Automated Labeling & Monitoring System**
+`Python` `Next.js` `Firebase` `ESP32` `Raspberry Pi` `OpenCV`
 
-An automated labeling machine with an integrated supervisory system for real-time monitoring and control.
+**Computer Vision**  
+Image processing and visual inspection using computer vision techniques.
 
-Combining software development, hardware integration and computer vision to improve industrial processes.
+`Python` `OpenCV` `Picamera2` `Raspberry Pi`
 
-`Python` · `Next.js` · `Firebase` · `ESP32` · `Raspberry Pi` · `OpenCV`
+### Currently exploring
 
-<br/>
-
-### Computer Vision
-
-**Image Processing & Visual Inspection**
-
-Exploring computer vision techniques for label inspection, image processing, object detection and automated visual analysis.
-
-`Python` · `OpenCV` · `Picamera2` · `Raspberry Pi`
-
-## Currently learning
-
-- Software engineering and development practices
-- Computer vision and image processing
+- Software engineering
+- Computer vision
 - Artificial intelligence
-- Automation and embedded systems
+- Embedded systems
 
 ---
 
 <div align="center">
 
-## Let's get in touch ♡
-
-<a href="mailto:maiagabrielly2008@gmail.com">
-<img src="https://img.shields.io/badge/Email-D99BB5?style=for-the-badge&logo=gmail&logoColor=211820" />
-</a>
-<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
-<img src="https://img.shields.io/badge/LinkedIn-E6BFD0?style=for-the-badge&logo=linkedin&logoColor=211820" />
-</a>
+<a href="https://github.com/gabrielly-js">GitHub</a> ·
+<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">LinkedIn</a> ·
+<a href="mailto:maiagabrielly2008@gmail.com">Email</a>
 
 <br/><br/>
 
-*Creating with purpose. Growing with every project.*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:80566D,100:211820&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=211820&height=3&section=footer" />
 
 </div>
