@@ -35,13 +35,21 @@ I enjoy building practical projects, exploring new technologies and connecting s
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
 </div>
 
+
 ### Selected projects
 
 **SmartPatch**
 
 Automated labeling machine with an integrated supervisory system for real-time monitoring and control.
 
-<img src="https://img.shields.io/badge/Python-B97894?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-B97894?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-B97894?style=flat-square&logo=firebase&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-B97894?style=flat-square&logo=opencv&logoColor=white" />
+<p>
+  <code>Python</code>
+  <code>Next.js</code>
+  <code>Firebase</code>
+  <code>ESP32</code>
+  <code>Raspberry Pi</code>
+  <code>OpenCV</code>
+</p>
 
 <br/>
 
@@ -49,25 +57,9 @@ Automated labeling machine with an integrated supervisory system for real-time m
 
 Image processing and visual inspection using computer vision techniques.
 
-<img src="https://img.shields.io/badge/Python-B97894?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-B97894?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-B97894?style=flat-square&logo=raspberrypi&logoColor=white" />
-
-### Currently exploring
-
-- Software engineering
-- Computer vision and image processing
-- Artificial intelligence
-- Automation and embedded systems
-
----
-
-<div align="center">
-
-<a href="mailto:maiagabrielly2008@gmail.com">Email</a> ·
-<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">LinkedIn</a> ·
-<a href="https://github.com/gabrielly-js">GitHub</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B97894&height=3&section=footer" />
-
-</div>
+<p>
+  <code>Python</code>
+  <code>OpenCV</code>
+  <code>Picamera2</code>
+  <code>Raspberry Pi</code>
+</p>
