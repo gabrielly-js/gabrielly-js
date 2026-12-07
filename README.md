@@ -1,22 +1,31 @@
-\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:211820,45:49303F,100:80566D&height=190&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=46&fontColor=F9EAF0&fontAlignY=43&desc=SOFTWARE%20%20%C2%B7%20%20TECHNOLOGY%20%20%C2%B7%20%20INNOVATION&descSize=13&descAlignY=70&descColor=E6B8CA](https://capsule-render.vercel.app/api?type=rect\&color=0:211820,45:49303F,100:80566D\&height=190\&section=header\&text=Gabrielly%20Maia%20Alencar\&fontSize=46\&fontColor=F9EAF0\&fontAlignY=43\&desc=SOFTWARE%20%20%C2%B7%20%20TECHNOLOGY%20%20%C2%B7%20%20INNOVATION\&descSize=13\&descAlignY=70\&descColor=E6B8CA)" />
+<div align="center">
 
-\<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:211820,45:49303F,100:80566D&height=190&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=46&fontColor=F9EAF0&fontAlignY=43&desc=SOFTWARE%20%20%C2%B7%20%20TECHNOLOGY%20%20%C2%B7%20%20INNOVATION&descSize=13&descAlignY=70&descColor=E6B8CA" />
+
+<br/>
 
 ### Hello, I'm Gabrielly! ♡
 
 **Information Technology Technician · Aspiring Software Developer**
 
-\<br/>
+<br/>
 
 *Curious about technology, passionate about learning and building meaningful things.*
 
-\<br/>
+<br/>
 
-\<a href="mailto\:maiagabrielly2008\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-49303F?style=flat-square&logo=gmail&logoColor=F3DCE6](https://img.shields.io/badge/EMAIL-49303F?style=flat-square\&logo=gmail\&logoColor=F3DCE6)" /> \</a> \<a href="[https://www.linkedin.com/in/gabriellymaiaalencar/](https://www.linkedin.com/in/gabriellymaiaalencar/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-49303F?style=flat-square&logo=linkedin&logoColor=F3DCE6](https://img.shields.io/badge/LINKEDIN-49303F?style=flat-square\&logo=linkedin\&logoColor=F3DCE6)" /> \</a> \<a href="[https://github.com/gabrielly-js](https://github.com/gabrielly-js)"> \<img src="[https://img.shields.io/badge/GITHUB-49303F?style=flat-square&logo=github&logoColor=F3DCE6](https://img.shields.io/badge/GITHUB-49303F?style=flat-square\&logo=github\&logoColor=F3DCE6)" /> \</a>
+<a href="mailto:maiagabrielly2008@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-49303F?style=flat-square&logo=gmail&logoColor=F3DCE6" />
+</a>
+<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
+<img src="https://img.shields.io/badge/LINKEDIN-49303F?style=flat-square&logo=linkedin&logoColor=F3DCE6" />
+</a>
+<a href="https://github.com/gabrielly-js">
+<img src="https://img.shields.io/badge/GITHUB-49303F?style=flat-square&logo=github&logoColor=F3DCE6" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -30,11 +39,11 @@ I'm especially interested in how software and hardware can work together to crea
 
 ## Tech & tools
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7](https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github\&perline=7)" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
 
-\</div>
+</div>
 
 ## Featured projects
 
@@ -48,7 +57,7 @@ Combining software development, hardware integration and computer vision to impr
 
 `Python` · `Next.js` · `Firebase` · `ESP32` · `Raspberry Pi` · `OpenCV`
 
-\<br/>
+<br/>
 
 ### Computer Vision
 
@@ -67,23 +76,23 @@ Exploring computer vision techniques for label inspection, image processing, obj
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## Let's get in touch ♡
 
-\<a href="mailto\:maiagabrielly2008\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-D99BB5?style=for-the-badge&logo=gmail&logoColor=211820](https://img.shields.io/badge/Email-D99BB5?style=for-the-badge\&logo=gmail\&logoColor=211820)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/gabriellymaiaalencar/](https://www.linkedin.com/in/gabriellymaiaalencar/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-E6BFD0?style=for-the-badge&logo=linkedin&logoColor=211820](https://img.shields.io/badge/LinkedIn-E6BFD0?style=for-the-badge\&logo=linkedin\&logoColor=211820)" />
-\</a>
+<a href="mailto:maiagabrielly2008@gmail.com">
+<img src="https://img.shields.io/badge/Email-D99BB5?style=for-the-badge&logo=gmail&logoColor=211820" />
+</a>
+<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
+<img src="https://img.shields.io/badge/LinkedIn-E6BFD0?style=for-the-badge&logo=linkedin&logoColor=211820" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 *Creating with purpose. Growing with every project.*
 
-\<br/>
+<br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:80566D,100:211820&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:80566D,100:211820\&height=100\&section=footer)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:80566D,100:211820&height=100&section=footer" />
 
-\</div>
+</div>
