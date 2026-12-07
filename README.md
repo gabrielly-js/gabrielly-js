@@ -22,7 +22,7 @@
 
 <br/><br/>
 
-*Code that moves things in the real world* 🩷
+*Code that moves things in the real world* 💗
 
 </div>
 
@@ -53,7 +53,7 @@ I like taking a project from the circuit board to the dashboard, combining embed
   </tr>
 </table>
 
-### 🩷 Tech stack
+### 💗 Tech stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase&perline=9" />
@@ -72,12 +72,7 @@ An automated labeling machine with a web system to monitor it in real time.
 - 🌸 Stepper motors control the conveyor and the label application
 - 🌸 A dashboard shows how many objects were processed and whether each label was applied correctly
 
-<img src="https://img.shields.io/badge/Python-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Stepper_motors-E7A9C3?style=flat-square&logoColor=white" />
+<sub>💗 Python · Next.js · Firebase · Raspberry Pi · OpenCV · Stepper motors</sub>
 
 <br/><br/>
 
@@ -85,15 +80,12 @@ An automated labeling machine with a web system to monitor it in real time.
 
 Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi with a camera module.
 
-<img src="https://img.shields.io/badge/Python-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Picamera2-E7A9C3?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-E7A9C3?style=flat-square&logoColor=white" />
+<sub>💗 Python · OpenCV · Picamera2 · Raspberry Pi</sub>
 
 <br/>
 
 <div align="center">
-  <sub>Open to connect · feel free to reach out on LinkedIn 🩷</sub>
+  <sub>Open to connect · feel free to reach out on LinkedIn 💗</sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=B97894&height=90&section=footer" width="100%" />
