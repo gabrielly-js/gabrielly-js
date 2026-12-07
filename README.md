@@ -57,7 +57,7 @@ I like taking a project from the circuit board to the dashboard, combining embed
   <img src="https://skillicons.dev/icons?i=opencv,raspberrypi,arduino,git,github&perline=9" />
 </div>
 
-###  Selected projects
+### 🤖 Selected projects
 
 #### 🏷️ SmartPatch
 <sub>Final project (TCC) · Information Technology Technician</sub>
