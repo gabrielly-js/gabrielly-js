@@ -1,87 +1,84 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100B18,100:241638&height=150&section=header&text=Gabrielly%20Maia&fontSize=48&fontColor=E8DFFF&fontAlignY=48&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21172D,50:39264F,100:594477&height=180&section=header&text=Gabrielly%20Maia&fontSize=52&fontColor=F4EAFE&fontAlignY=45&desc=technology%20%20%C2%B7%20%20creativity%20%20%C2%B7%20%20innovation&descSize=15&descAlignY=70&descColor=DCC8F2" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=16&duration=3500&pause=1200&color=BDA4E8&center=true&vCenter=true&width=550&lines=Information+Technology+%26+Software;Exploring+ideas+through+technology;Building+things+that+make+a+difference." />
+### Hello, I'm Gabrielly! ♡
 
-<br/><br/>
+**Information Technology Technician · Aspiring Software Developer**
 
-[![GitHub](https://img.shields.io/badge/GitHub-gabrielly--js-211A2E?style=flat-square&logo=github&logoColor=D8C5FF)](https://github.com/gabrielly-js)
-![Location](https://img.shields.io/badge/Manaus-Brazil-211A2E?style=flat-square&logo=googlemaps&logoColor=D8C5FF)
+Brazil 🇧🇷
+
+<br/>
+
+*Curious mind, creative spirit, and a passion for building things through technology.*
 
 </div>
 
-<br/>
+---
 
-## About me
+## ✿ A little about me
 
-I'm Gabrielly, an Information Technology technician from Brazil with an interest in software development, engineering and technology.
+I'm an Information Technology technician interested in software development, computer vision, automation and engineering.
 
-I enjoy turning ideas into practical solutions, exploring different technologies and learning through hands-on projects.
+I enjoy exploring new technologies, solving problems and turning ideas into practical projects.
 
-My main interests include software development, computer vision, automation and the integration of hardware and software.
+I'm especially interested in how software and hardware can work together to create meaningful solutions.
 
-I believe that good technology starts with curiosity and grows through experimentation.
-
-<br/>
-
-## Technologies
+## ♡ Tech & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github,vscode&perline=5" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
 
 </div>
 
-<br/>
-
-## Selected projects
+## ✧ Featured projects
 
 ### SmartPatch
-
 **Automated Labeling & Monitoring System**
 
 An automated labeling machine with an integrated supervisory system for real-time monitoring and control.
 
-Combining software development, hardware integration and computer vision to improve industrial processes.
+A project combining software development, hardware integration and computer vision to improve industrial processes.
 
-`Python` `Next.js` `Firebase` `ESP32` `Raspberry Pi` `OpenCV`
+`Python` · `Next.js` · `Firebase` · `ESP32` · `Raspberry Pi` · `OpenCV`
 
----
+### Computer Vision
+**Image Processing & Visual Inspection**
 
-### Computer Vision & Image Processing
+Exploring computer vision techniques for label inspection, image processing, object detection and automated visual analysis.
 
-**Visual Inspection and Automated Analysis**
+`Python` · `OpenCV` · `Picamera2` · `Raspberry Pi`
 
-Exploring computer vision techniques for image processing, label inspection, object detection and visual analysis.
+## ☁ Currently learning
 
-`Python` `OpenCV` `Picamera2` `Raspberry Pi`
+- Software engineering and development practices
+- Computer vision and image processing
+- Artificial intelligence
+- Automation and embedded systems
 
-<br/>
-
-## Currently exploring
-
-- Improving software engineering skills
-- Developing more advanced applications
-- Exploring artificial intelligence and computer vision
-- Learning about automation and embedded systems
-- Building projects that connect software and the real world
-
-
-## Let's connect
+## Let's get in touch ♡
 
 <div align="center">
 
+<a href="mailto:maiagabrielly2008@gmail.com">
+<img src="https://img.shields.io/badge/Email-C9A7E8?style=for-the-badge&logo=gmail&logoColor=352342" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
+<img src="https://img.shields.io/badge/LinkedIn-DCC8F2?style=for-the-badge&logo=linkedin&logoColor=352342" />
+</a>
+&nbsp;
 <a href="https://github.com/gabrielly-js">
-<img src="https://img.shields.io/badge/GitHub-211A2E?style=for-the-badge&logo=github&logoColor=E8DFFF"/>
+<img src="https://img.shields.io/badge/GitHub-E8DDF5?style=for-the-badge&logo=github&logoColor=352342" />
 </a>
 
 <br/><br/>
 
-*Always curious. Always creating.*
+*Made with curiosity and a little bit of lavender.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241638,100:100B18&height=90&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:594477,100:21172D&height=100&section=footer" />
 
 </div>
