@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B97894&height=110&section=header" width="100%" />
+
 <div align="center">
 
 # Gabrielly Maia Alencar
@@ -20,19 +22,19 @@
 
 <br/><br/>
 
-*Code that moves things in the real world.*
+*Code that moves things in the real world* 🩷
 
 </div>
 
----
+<br/>
 
-### About me
+### 🌸 About me
 
 I'm an IT technician from Brazil who builds software that interacts with the physical world: machines, sensors and cameras controlled by code.
 
 I like taking a project from the circuit board to the dashboard, combining embedded hardware, computer vision and web interfaces.
 
-### What I work with
+### 🎀 What I work with
 
 <table>
   <tr>
@@ -41,7 +43,7 @@ I like taking a project from the circuit board to the dashboard, combining embed
       <sub>Web apps and dashboards with Next.js, React and Firebase.</sub>
     </td>
     <td width="33%" valign="top">
-      <b>👁️ Computer Vision</b><br/>
+      <b>📷 Computer Vision</b><br/>
       <sub>Image processing and visual inspection with OpenCV and Python.</sub>
     </td>
     <td width="33%" valign="top">
@@ -51,7 +53,7 @@ I like taking a project from the circuit board to the dashboard, combining embed
   </tr>
 </table>
 
-### Tech stack
+### 🩷 Tech stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase&perline=9" />
@@ -59,29 +61,39 @@ I like taking a project from the circuit board to the dashboard, combining embed
   <img src="https://skillicons.dev/icons?i=opencv,raspberrypi,arduino,git,github&perline=9" />
 </div>
 
-### Selected projects
+### 🌷 Selected projects
 
 #### 🏷️ SmartPatch
 <sub>Final project (TCC) · Information Technology Technician</sub>
 
 An automated labeling machine with a web system to monitor it in real time.
 
-- A Raspberry Pi camera detects the objects on the conveyor using computer vision
-- Stepper motors control the conveyor and the label application
-- A dashboard shows how many objects were processed and whether each label was applied correctly
+- 🌸 A Raspberry Pi camera detects the objects on the conveyor using computer vision
+- 🌸 Stepper motors control the conveyor and the label application
+- 🌸 A dashboard shows how many objects were processed and whether each label was applied correctly
 
-`Python` `Next.js` `Firebase` `Raspberry Pi` `OpenCV` `Stepper motors`
+<img src="https://img.shields.io/badge/Python-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Stepper_motors-E7A9C3?style=flat-square&logoColor=white" />
 
-<br/>
+<br/><br/>
 
-#### 👁️ Computer Vision
+#### 📷 Computer Vision
 
 Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi with a camera module.
 
-`Python` `OpenCV` `Picamera2` `Raspberry Pi`
+<img src="https://img.shields.io/badge/Python-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Picamera2-E7A9C3?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-E7A9C3?style=flat-square&logoColor=white" />
 
----
+<br/>
 
 <div align="center">
-  <sub>Open to connect · feel free to reach out on LinkedIn</sub>
+  <sub>Open to connect · feel free to reach out on LinkedIn 🩷</sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B97894&height=90&section=footer" width="100%" />
