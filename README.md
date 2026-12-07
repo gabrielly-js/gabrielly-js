@@ -1,264 +1,184 @@
+ <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:102A43,100:00D9FF&height=190&section=header&text=GABRIELLY%20MAIA&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20%7C%20AUTOMATION%20%7C%20INNOVATION&descAlignY=60&descSize=13&animation=fadeIn" />
 
-\<!--
-&#x20; README PROFILE
-&#x20; Theme: JARVIS / CYBERPUNK / FUTURISTIC AI
-&#x20; Replace YOUR_USERNAME and social links with your information.
-\-->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Information+Technology+Technician;Exploring+Software+Engineering;Building+ideas+into+reality." />
 
-\<div align="center">
+<br>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:0B1F3A,100:00D9FF&height=180&section=header&text=SYSTEM%20INITIALIZED&fontSize=35&fontColor=00E5FF&fontAlignY=38&desc=Welcome%20to%20my%20digital%20universe&descAlignY=58&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,40:0B1F3A,100:00D9FF\&height=180\&section=header\&text=SYSTEM%20INITIALIZED\&fontSize=35\&fontColor=00E5FF\&fontAlignY=38\&desc=Welcome%20to%20my%20digital%20universe\&descAlignY=58\&descSize=15\&animation=fadeIn)" />
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&logo=probot&logoColor=black" />
+<img src="https://img.shields.io/badge/LOCATION-MANAUS%2C%20BRAZIL-7B61FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://komarev.com/ghpvc/?username=gabrielly-js&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Initializing+developer+profile...;Software+%7C+Automation+%7C+Technology;Turning+ideas+into+intelligent+solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+%F0%9F%91%8B;Initializing+developer+profile...;Software+%7C+Automation+%7C+Technology;Turning+ideas+into+intelligent+solutions)." alt="Typing SVG" />
-
-\<br>
-
-\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&logo=probot&logoColor=black](https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge\&logo=probot\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/STATUS-LEARNING-7B61FF?style=for-the-badge&logo=bookstack&logoColor=white](https://img.shields.io/badge/STATUS-LEARNING-7B61FF?style=for-the-badge\&logo=bookstack\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/FOCUS-TECHNOLOGY-00E5FF?style=for-the-badge&logo=target&logoColor=black](https://img.shields.io/badge/FOCUS-TECHNOLOGY-00E5FF?style=for-the-badge\&logo=target\&logoColor=black)" />
-
-\<br>\<br>
-
-**`> ACCESS GRANTED // DEVELOPER PROFILE`**
-
-\</div>
+</div>
 
 ---
 
 ## `01` // ABOUT ME
 
-\<img align="right" width="180" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)" />
+<img align="right" width="170" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-```yaml
-name: "Your Name"
-location: "Manaus, Amazonas - Brazil"
-role: "Information Technology Technician"
-field:
-  - Software Development
-  - Computer Vision
-  - Automation
-  - Technology & Innovation
+Hello! I'm **Gabrielly Maia**, an Information Technology technician from Manaus, Brazil.
 
-currently_learning:
-  - Software Engineering
-  - Artificial Intelligence
-  - Full Stack Development
+I'm passionate about technology, software development and innovation. I enjoy exploring how programming, automation and computer vision can be combined to create solutions to real-world problems.
 
-interests:
-  - Building innovative solutions
-  - Solving real-world problems
-  - Exploring emerging technologies
+My experience includes developing practical projects involving software, hardware integration and intelligent monitoring systems.
 
-motto: "Imagine. Build. Innovate."
-```
+- Software Development
+- Computer Vision
+- Automation & Embedded Systems
+- Artificial Intelligence
+- Technology & Innovation
 
-I'm passionate about technology and the possibilities it creates to transform ideas into real-world solutions.
+**My goal:** Keep learning, building and turning ideas into meaningful solutions.
 
-With a technical background in **Information Technology**, I enjoy exploring software development, automation, computer vision and intelligent systems.
-
-I believe technology is more than writing code — it's about solving problems, creating opportunities and building things that make a difference.
-
-**Always learning. Always building. Always evolving.**
+<br clear="right"/>
 
 ---
 
 ## `02` // TECH STACK
 
-\<div align="center">
+<div align="center">
 
-### PROGRAMMING LANGUAGES
+**LANGUAGES**
 
-\<img src="[https://skillicons.dev/icons?i=python,js,ts,html,css](https://skillicons.dev/icons?i=python,js,ts,html,css)" />
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" />
 
-### FRAMEWORKS & DEVELOPMENT
+**FRAMEWORKS & DEVELOPMENT**
 
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,firebase](https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,firebase)" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,firebase" />
 
-### HARDWARE & AUTOMATION
+**HARDWARE & COMPUTER VISION**
 
-\<img src="[https://skillicons.dev/icons?i=raspberrypi,arduino](https://skillicons.dev/icons?i=raspberrypi,arduino)" />
+<img src="https://skillicons.dev/icons?i=raspberrypi,arduino,opencv" />
 
-### TOOLS & ENVIRONMENT
+**TOOLS & ENVIRONMENT**
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,figma](https://skillicons.dev/icons?i=git,github,vscode,linux,figma)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 
-\</div>
-
----
-
-## `03` // DEVELOPMENT ENVIRONMENT
-
-\<div align="center">
-
-| TOOL                                                                                                                           | PURPOSE                 |
-| :----------------------------------------------------------------------------------------------------------------------------- | :---------------------- |
-| \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="20"/> VS Code                | Code editor             |
-| \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="20"/> Git                          | Version control         |
-| \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="20"/> GitHub                 | Repository management   |
-| \<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)" width="20"/> Figma                    | Interface design        |
-| \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" width="20"/> Linux                    | Development environment |
-| \<img src="[https://skillicons.dev/icons?i=raspberrypi](https://skillicons.dev/icons?i=raspberrypi)" width="20"/> Raspberry Pi | Embedded systems        |
-
-\</div>
+</div>
 
 ---
 
-## `04` // FEATURED PROJECTS
+## `03` // FEATURED PROJECTS
 
-\<div align="center">
+<div align="center">
 
 ### ◈ SMARTPATCH
 
 **Automated Labeling & Intelligent Monitoring System**
 
-\<img src="[https://img.shields.io/badge/PROJECT-AUTOMATION-00E5FF?style=flat-square](https://img.shields.io/badge/PROJECT-AUTOMATION-00E5FF?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/COMPUTER-VISION-7B61FF?style=flat-square](https://img.shields.io/badge/COMPUTER-VISION-7B61FF?style=flat-square)"/>
+<img src="https://img.shields.io/badge/AUTOMATION-00E5FF?style=flat-square" />
+<img src="https://img.shields.io/badge/COMPUTER_VISION-7B61FF?style=flat-square" />
+<img src="https://img.shields.io/badge/IoT-00E5FF?style=flat-square" />
 
 An automated labeling machine with an integrated supervisory system for real-time monitoring and control.
 
-**Technologies:**
+**Technologies:** Python · Next.js · Firebase · ESP32 · Raspberry Pi · OpenCV
 
-`Python` `Next.js` `Firebase` `ESP32` `Raspberry Pi` `OpenCV`
+### ◈ COMPUTER VISION
 
+**Visual Inspection & Image Processing**
 
+<img src="https://img.shields.io/badge/IMAGE_PROCESSING-00E5FF?style=flat-square" />
+<img src="https://img.shields.io/badge/PYTHON-7B61FF?style=flat-square" />
 
-\<br>
+Exploring image processing and computer vision techniques for automated label inspection, object detection and visual analysis.
 
-### ◈ COMPUTER VISION LAB
+**Technologies:** Python · OpenCV · Raspberry Pi · Picamera2
 
-**Image Processing & Visual Inspection**
-
-\<img src="[https://img.shields.io/badge/PROJECT-COMPUTER_VISION-00E5FF?style=flat-square](https://img.shields.io/badge/PROJECT-COMPUTER_VISION-00E5FF?style=flat-square)"/>
-
-Experiments with image processing, object detection, label inspection and automated visual analysis using Raspberry Pi and OpenCV.
-
-**Technologies:**
-
-`Python` `OpenCV` `Raspberry Pi` `Picamera2`
-
-
-
-\</div>
-
-> Replace the repository links with the actual project URLs. Add more project cards as your portfolio grows.
+</div>
 
 ---
 
-## `05` // CURRENT OBJECTIVES
-
-\<div align="left">
-
-\<img src="[https://img.shields.io/badge/JARVIS_TERMINAL-v2.0-00E5FF?style=flat-square&logo=windowsterminal&logoColor=black](https://img.shields.io/badge/JARVIS_TERMINAL-v2.0-00E5FF?style=flat-square\&logo=windowsterminal\&logoColor=black)"/>
+## `04` // CURRENT OBJECTIVES
 
 ```bash
-┌──(developer㉿workspace)-[~/objectives]
+┌──(gabrielly㉿workspace)-[~/future]
 └─$ ./initialize_goals.sh
 
-[+] Initializing development roadmap...
-[✓] Information Technology technical training
+[✓] Technical training in Information Technology
 [✓] Developing practical engineering projects
-[~] Improving programming skills
+[~] Improving software development skills
 [~] Exploring Artificial Intelligence
+[~] Deepening knowledge in Computer Vision
 [~] Mastering Software Engineering
-[~] Building innovative applications
 [ ] Contributing to open-source projects
-[ ] Developing a strong professional portfolio
+[ ] Building innovative solutions
 
-┌──────────────────────────────────────────┐
-│  SYSTEM MESSAGE:                         │
-│  Progress is continuous. Keep building.  │
-└──────────────────────────────────────────┘
-
-STATUS: IN PROGRESS...
+SYSTEM STATUS: ALWAYS LEARNING_
 ```
 
-\</div>
+---
+
+## `05` // GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gabrielly-js&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=7B61FF&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielly-js&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF&langs_count=8" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=gabrielly-js&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=7B61FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielly-js&bg_color=050816&color=00E5FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
 
 ---
 
-## `06` // GITHUB ANALYTICS
+## `06` // ACHIEVEMENTS
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=7B61FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&count_private=true\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&icon_color=7B61FF\&text_color=FFFFFF\&rank_icon=github)" />
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=gabrielly-js&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&text_color=FFFFFF\&langs_count=8)" />
-
-\<br>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=7B61FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=transparent\&hide_border=true\&background=050816\&ring=00E5FF\&fire=7B61FF\&currStreakLabel=00E5FF\&sideLabels=FFFFFF\&dates=AAAAAA)" />
-
-\<br>\<br>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00E5FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=050816\&color=00E5FF\&line=7B61FF\&point=FFFFFF\&area=true\&hide_border=true)" />
-
-\</div>
+</div>
 
 ---
 
-## `07` // ACHIEVEMENTS UNLOCKED
+## `07` // CONTRIBUTION MATRIX
 
-\<div align="center">
+<div align="center">
 
-\<img width="95%" src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=10\&column=4)" />
+<img src="https://raw.githubusercontent.com/gabrielly-js/gabrielly-js/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
-\</div>
-
----
-
-## `08` // CONTRIBUTION MATRIX
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake Animation"/>
-
-\</div>
+</div>
 
 ---
 
-## `09` // CONNECT WITH ME
+## `08` // CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="https://www.linkedin.com/in/gabriellymaiaalencar/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<a href="[https://www.instagram.com/YOUR_INSTAGRAM/](https://www.instagram.com/YOUR_INSTAGRAM/)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a>
+<a href="https://www.instagram.com/gabriellyleaks/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/Email-00E5FF?style=for-the-badge\&logo=gmail\&logoColor=black)"/> \</a>
+<a href="https://github.com/gabrielly-js">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0B1F3A,100:050816&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:0B1F3A,100:050816\&height=120\&section=footer)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:050816&height=120&section=footer" />
 
-### `SYSTEM SHUTDOWN: NOT YET.`
+### `SYSTEM STATUS: EVOLVING`
 
 **Building the future, one line of code at a time.**
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=for-the-badge\&color=00E5FF\&label=PROFILE+VIEWS)" />
+<sub>Designed & developed by Gabrielly Maia · 2026</sub>
 
-\<sub>© 2026 // Designed with curiosity, logic and creativity.\</sub>
-
-\</div>
-
-
-<!--
-**gabrielly-js/gabrielly-js** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
