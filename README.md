@@ -4,7 +4,7 @@
 
 **Information Technology Technician**
 
-Software Development · Computer Vision · Automation
+<sub>Software Development · Computer Vision · Automation</sub>
 
 <br/>
 
@@ -18,6 +18,10 @@ Software Development · Computer Vision · Automation
   <img src="https://img.shields.io/badge/GITHUB-B97894?style=flat-square&logo=github&logoColor=white" />
 </a>
 
+<br/><br/>
+
+*Code that moves things in the real world.*
+
 </div>
 
 ---
@@ -28,26 +32,43 @@ I'm an IT technician from Brazil who builds software that interacts with the phy
 
 I like taking a project from the circuit board to the dashboard, combining embedded hardware, computer vision and web interfaces.
 
+### What I work with
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>💻 Software</b><br/>
+      <sub>Web apps and dashboards with Next.js, React and Firebase.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>👁️ Computer Vision</b><br/>
+      <sub>Image processing and visual inspection with OpenCV and Python.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <b>⚙️ Automation</b><br/>
+      <sub>Machines controlled by Raspberry Pi, sensors and stepper motors.</sub>
+    </td>
+  </tr>
+</table>
+
 ### Tech stack
 
-**Languages & Web**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase&perline=9" />
-
-**Hardware & Vision**
-
-<img src="https://skillicons.dev/icons?i=opencv,raspberrypi,arduino&perline=9" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github&perline=9" />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase&perline=9" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=opencv,raspberrypi,arduino,git,github&perline=9" />
+</div>
 
 ### Selected projects
 
 #### 🏷️ SmartPatch
-*Final project (TCC) · Information Technology Technician*
+<sub>Final project (TCC) · Information Technology Technician</sub>
 
-Automated labeling machine with a supervisory web system for real-time monitoring. A Raspberry Pi camera detects the objects on the conveyor with computer vision, controls the label application and reports to the dashboard whether each label was applied correctly.
+An automated labeling machine with a web system to monitor it in real time.
+
+- A Raspberry Pi camera detects the objects on the conveyor using computer vision
+- Stepper motors control the conveyor and the label application
+- A dashboard shows how many objects were processed and whether each label was applied correctly
 
 `Python` `Next.js` `Firebase` `Raspberry Pi` `OpenCV` `Stepper motors`
 
@@ -55,6 +76,12 @@ Automated labeling machine with a supervisory web system for real-time monitorin
 
 #### 👁️ Computer Vision
 
-Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi.
+Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi with a camera module.
 
 `Python` `OpenCV` `Picamera2` `Raspberry Pi`
+
+---
+
+<div align="center">
+  <sub>Open to connect · feel free to reach out on LinkedIn</sub>
+</div>
