@@ -69,23 +69,6 @@ Exploring computer vision techniques for image processing, label inspection, obj
 - Learning about automation and embedded systems
 - Building projects that connect software and the real world
 
-<br/>
-
-## GitHub activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gabrielly-js&show_icons=true&hide_border=true&bg_color=100B18&title_color=C9B2F0&icon_color=A98BDD&text_color=E8E0F0&ring_color=A98BDD" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielly-js&layout=compact&hide_border=true&bg_color=100B18&title_color=C9B2F0&text_color=E8E0F0&langs_count=6" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielly-js&bg_color=100B18&color=C9B2F0&line=A98BDD&point=E8DFFF&area=true&hide_border=true" />
-
-</div>
-
-<br/>
 
 ## Let's connect
 
