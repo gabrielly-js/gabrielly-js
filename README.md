@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/GITHUB-B97894?style=flat-square&logo=github&logoColor=white" />
 </a>
 <br/><br/>
-*Code that moves things in the real world* 💗
+Code that moves things in the real world.
 </div>
 
 <br/>
@@ -30,7 +30,7 @@
 I'm an IT technician from Brazil who builds software that interacts with the physical world: machines, sensors and cameras controlled by code. 
 I like taking a project from the circuit board to the dashboard, combining embedded hardware, computer vision and web interfaces.
 
-### 🎀 What I work with
+### 📎 What I work with
 
 <table>
   <tr>
@@ -64,14 +64,12 @@ I like taking a project from the circuit board to the dashboard, combining embed
 
 An automated labeling machine with a web system to monitor it in real time.
 
-- 🌸 A Raspberry Pi camera detects the objects on the conveyor using computer vision
-- 🌸 Stepper motors control the conveyor and the label application
-- 🌸 A dashboard shows how many objects were processed and whether each label was applied correctly
+-  A Raspberry Pi camera detects the objects on the conveyor using computer vision
+-  Stepper motors control the conveyor and the label application
+-  A dashboard shows how many objects were processed and whether each label was applied correctly
 
 <sub> Python · Next.js · Firebase · Raspberry Pi · OpenCV · Stepper motors</sub>
-
 <br/><br/>
-
 #### 📷 Computer Vision
 
 Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi with a camera module.
