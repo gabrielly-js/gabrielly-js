@@ -6,10 +6,6 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&logo=probot&logoColor=black" />
-<img src="https://img.shields.io/badge/LOCATION-MANAUS%2C%20BRAZIL-7B61FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://komarev.com/ghpvc/?username=gabrielly-js&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
-
 </div>
 
 ---
