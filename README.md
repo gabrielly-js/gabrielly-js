@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21172D,50:39264F,100:594477&height=180&section=header&text=Gabrielly%20Maia&fontSize=52&fontColor=F4EAFE&fontAlignY=45&desc=technology%20%20%C2%B7%20%20creativity%20%20%C2%B7%20%20innovation&descSize=15&descAlignY=70&descColor=DCC8F2" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:21172D,50:39264F,100:594477&height=180&section=header&text=Gabrielly%20Maia%20Alencar&fontSize=52&fontColor=F4EAFE&fontAlignY=45&desc=technology%20%20%C2%B7%20%20creativity%20%20%C2%B7%20%20innovation&descSize=15&descAlignY=70&descColor=DCC8F2" />
 
 <br/>
 
@@ -77,7 +77,6 @@ Exploring computer vision techniques for label inspection, image processing, obj
 
 <br/><br/>
 
-*Made with curiosity and a little bit of lavender.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:594477,100:21172D&height=100&section=footer" />
 
