@@ -19,19 +19,15 @@
 <a href="https://github.com/gabrielly-js">
   <img src="https://img.shields.io/badge/GITHUB-B97894?style=flat-square&logo=github&logoColor=white" />
 </a>
-
 <br/><br/>
-
 *Code that moves things in the real world* 💗
-
 </div>
 
 <br/>
 
 ### 🌸 About me
 
-I'm an IT technician from Brazil who builds software that interacts with the physical world: machines, sensors and cameras controlled by code.
-
+I'm an IT technician from Brazil who builds software that interacts with the physical world: machines, sensors and cameras controlled by code. 
 I like taking a project from the circuit board to the dashboard, combining embedded hardware, computer vision and web interfaces.
 
 ### 🎀 What I work with
@@ -72,7 +68,7 @@ An automated labeling machine with a web system to monitor it in real time.
 - 🌸 Stepper motors control the conveyor and the label application
 - 🌸 A dashboard shows how many objects were processed and whether each label was applied correctly
 
-<sub>💗 Python · Next.js · Firebase · Raspberry Pi · OpenCV · Stepper motors</sub>
+<sub> Python · Next.js · Firebase · Raspberry Pi · OpenCV · Stepper motors</sub>
 
 <br/><br/>
 
@@ -80,12 +76,12 @@ An automated labeling machine with a web system to monitor it in real time.
 
 Image processing and visual inspection using computer vision techniques, running on a Raspberry Pi with a camera module.
 
-<sub>💗 Python · OpenCV · Picamera2 · Raspberry Pi</sub>
+<sub> Python · OpenCV · Picamera2 · Raspberry Pi</sub>
 
 <br/>
 
 <div align="center">
-  <sub>Open to connect · feel free to reach out on LinkedIn 💗</sub>
+  <sub>Open to connect · feel free to reach out on LinkedIn </sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=B97894&height=90&section=footer" width="100%" />
