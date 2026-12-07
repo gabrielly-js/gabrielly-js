@@ -71,8 +71,9 @@ An automated labeling machine with a web system to monitor it in real time.
 <sub> Python · Next.js · Firebase · Raspberry Pi · OpenCV · Stepper motors</sub>
 <br/>
 
+
 <div align="center">
-  <sub>Open to connect · feel free to reach out on LinkedIn </sub>
+  <sub>Open to connect · Feel free to reach out on LinkedIn </sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=B97894&height=90&section=footer" width="100%" />
