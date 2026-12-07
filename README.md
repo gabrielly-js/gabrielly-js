@@ -23,19 +23,19 @@ Software Development · Computer Vision · Automation
 
 ---
 
-### <img src="https://img.shields.io/badge/01-B97894?style=flat-square" /> About me
+### About me
 
 I'm an Information Technology technician from Brazil, interested in software development, computer vision and automation.
 
 I enjoy building practical projects, exploring new technologies and connecting software with the physical world.
 
-### <img src="https://img.shields.io/badge/02-B97894?style=flat-square" /> Technologies
+### Technologies
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,opencv,raspberrypi,arduino,git,github&perline=7" />
 </div>
 
-### <img src="https://img.shields.io/badge/03-B97894?style=flat-square" /> Selected projects
+### Selected projects
 
 **SmartPatch**
 
@@ -51,7 +51,7 @@ Image processing and visual inspection using computer vision techniques.
 
 <img src="https://img.shields.io/badge/Python-B97894?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-B97894?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-B97894?style=flat-square&logo=raspberrypi&logoColor=white" />
 
-### <img src="https://img.shields.io/badge/04-B97894?style=flat-square" /> Currently exploring
+### Currently exploring
 
 - Software engineering
 - Computer vision and image processing
@@ -66,7 +66,7 @@ Image processing and visual inspection using computer vision techniques.
 <a href="https://www.linkedin.com/in/gabriellymaiaalencar/">LinkedIn</a> ·
 <a href="https://github.com/gabrielly-js">GitHub</a>
 
-<br/>
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=B97894&height=3&section=footer" />
 
