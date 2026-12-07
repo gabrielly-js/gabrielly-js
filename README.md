@@ -175,10 +175,4 @@ SYSTEM STATUS: ALWAYS LEARNING_
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:050816&height=120&section=footer" />
 
-### `SYSTEM STATUS: EVOLVING`
-
-**Building the future, one line of code at a time.**
-
-<sub>Designed & developed by Gabrielly Maia · 2026</sub>
-
 </div>
