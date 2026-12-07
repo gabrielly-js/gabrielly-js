@@ -12,8 +12,6 @@
 
 ## `01` // ABOUT ME
 
-<img align="right" width="170" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
-
 Hello! I'm **Gabrielly Maia**, an Information Technology technician from Manaus, Brazil.
 
 I'm passionate about technology, software development and innovation. I enjoy exploring how programming, automation and computer vision can be combined to create solutions to real-world problems.
@@ -25,8 +23,6 @@ My experience includes developing practical projects involving software, hardwar
 - Automation & Embedded Systems
 - Artificial Intelligence
 - Technology & Innovation
-
-**My goal:** Keep learning, building and turning ideas into meaningful solutions.
 
 <br clear="right"/>
 
@@ -90,7 +86,7 @@ Exploring image processing and computer vision techniques for automated label in
 ## `04` // CURRENT OBJECTIVES
 
 ```bash
-┌──(gabrielly㉿workspace)-[~/future]
+┌──(gabriellyworkspace)-[~/future]
 └─$ ./initialize_goals.sh
 
 [✓] Technical training in Information Technology
@@ -102,7 +98,6 @@ Exploring image processing and computer vision techniques for automated label in
 [ ] Contributing to open-source projects
 [ ] Building innovative solutions
 
-SYSTEM STATUS: ALWAYS LEARNING_
 ```
 
 ---
